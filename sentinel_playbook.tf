@@ -9,12 +9,7 @@ variable "playbook_name" {
   default     = "sentinel-incident-response-playbook"
 }
 
-variable "location" {
-  description = "Azure region"
-  type        = string
-  default     = "East US"
-}
-
+# Reuse the shared location variable declared in azure_siem_pipeline.tf.
 # Client configuration
 data "azurerm_client_config" "current" {}
 
